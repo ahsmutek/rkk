@@ -225,6 +225,19 @@ The app itself never calls `/api/config`. Who does, and how often, is unknown.
 worker. Vercel's own build tool, run locally before the last fixes, also
 produced no ISR routes and one function, and included `sw.js`.
 
+## Next.js 16
+
+After this report was first written, Next.js was upgraded from 14.0.3 to 16.5.3,
+because version 14 no longer gets security fixes. React stays at 18.2; Next.js 17
+will need React 19.
+
+- Builds use Turbopack. Jest uses `next/jest`, so the Babel configuration is gone.
+  `yarn lint` runs ESLint directly.
+- All unit and browser tests pass, as does an update from the Next.js 14 build.
+- The sizes in section 5 are from Next.js 14. With 16, before the 2027 calendar, a
+  first visit took 125 requests and 3.17 MB, and the home page loaded 262 KB of
+  JavaScript (gzip).
+
 ## 14. Before deployment
 
 1. **Install with Yarn 1.** The project pins Yarn 1.22.22 for Volta, so `yarn` uses
