@@ -2,24 +2,32 @@
   "name": "rkk",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": "24.x"
+  },
+  "volta": {
+    "node": "24.2.0",
+    "yarn": "1.22.22"
+  },
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "dev": "npm run generate && next dev",
+    "build": "npm run generate && next build && node scripts/generate-sw.js",
     "start": "next start",
-    "test": "jest && npm run check-formatting && npm run lint",
+    "test": "npm run generate && jest && npm run check-formatting && npm run lint",
     "test:watch": "jest --watch",
     "check-formatting": "prettier --check './src/**/*.{ts,tsx}'",
     "fix-formatting": "prettier --write './src/**/*.{ts,tsx}'",
-    "lint": "next lint",
-    "prepare": "husky install"
+    "lint": "eslint src --ext .js,.jsx,.ts,.tsx",
+    "prepare": "husky install",
+    "generate": "node scripts/generate-content.js",
+    "test:e2e": "npm --prefix e2e test"
   },
   "dependencies": {
     "classnames": "^2.3.1",
     "gray-matter": "^4.0.3",
     "luxon": "^3.4.3",
-    "next": "14.0.3",
+    "next": "16.5.3",
     "next-mdx-remote": "^3.0.4",
-    "next-pwa": "^5.6.0",
     "react": "18.2.0",
     "react-calendar": "^4.6.1",
     "react-dom": "18.2.0"
@@ -34,15 +42,15 @@
     "@types/react": "^18.2.33",
     "@typescript-eslint/eslint-plugin": "^6.9.0",
     "autoprefixer": "^10.3.4",
-    "babel-jest": "^29.7.0",
     "cors": "^2.8.5",
     "eslint": "8.52.0",
     "eslint-config-next": "13.5.6",
     "eslint-config-prettier": "^9.0.0",
-    "eslint-plugin-jsx-a11y": "^6.4.1",
+    "eslint-plugin-jsx-a11y": "^6.10.2",
     "eslint-plugin-prettier": "^5.0.1",
     "husky": "^8.0.3",
     "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0",
     "lint-staged": "^15.0.2",
     "postcss": "^8.4.31",
     "prettier": "^3.0.3",

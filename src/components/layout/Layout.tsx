@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React from 'react';
 import Head from 'next/head';
 import Title from 'components/layout/Title';
 import copy from 'consts/copy';
@@ -19,17 +19,6 @@ export default function Layout({
 }: LayoutPropsType) {
   useFontSize();
   useFontFamily();
-
-  useEffect(() => {
-    if (
-      typeof window !== 'undefined' &&
-      'serviceWorker' in navigator &&
-      window.workbox !== undefined
-    ) {
-      const wb = window.workbox;
-      wb.register();
-    }
-  }, []);
 
   return (
     <div className="py-4">

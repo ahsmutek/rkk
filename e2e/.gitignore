@@ -1,0 +1,2 @@
+# The root .gitignore ignores every package-lock.json; this one must be kept.
+!package-lock.json

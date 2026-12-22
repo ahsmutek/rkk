@@ -1,32 +1,18 @@
-import fs from 'fs';
-import path from 'path';
-import matter from 'gray-matter';
 import Layout from 'components/layout/Layout';
 import { InfoForDayFacade } from 'components/layout/InfoForDayFacade';
 import { CustomPrayersList } from 'components/layout/CustomPrayersList';
-import { CUSTOM_PRAYERS_PATH, customPrayersFilePaths } from 'utils/mdxUtils';
-import { getPrayerDataFromMeta } from 'utils/getPrayerDataFromMeta';
+import type { CustomPrayerListItem } from 'content/types';
+import prayers from 'generated/custom.json';
+import { useTemporalState } from 'time';
 
-export default function CustomPrayersIndex({ prayers }) {
+export default function CustomPrayersIndex() {
+  // The day's header comes first, so the rest waits for it instead of jumping.
+  if (!useTemporalState()) return <Layout>{null}</Layout>;
+
   return (
     <Layout showSettingsLink>
-      {<InfoForDayFacade />}
-      <CustomPrayersList prayers={prayers} />
+      <InfoForDayFacade />
+      <CustomPrayersList prayers={prayers as CustomPrayerListItem[]} />
     </Layout>
   );
-}
-
-export function getStaticProps() {
-  const prayers = customPrayersFilePaths
-    .map(filePath => {
-      const source = fs.readFileSync(path.join(CUSTOM_PRAYERS_PATH, filePath));
-      const { content, data } = matter(source);
-
-      const prayerData = getPrayerDataFromMeta({ meta: data, filePath });
-
-      return { content, data, ...prayerData };
-    })
-    .sort((a, b) => a.ID - b.ID);
-
-  return { props: { prayers } };
 }

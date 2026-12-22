@@ -2,9 +2,9 @@ import cx from 'classnames';
 import CurrentTimeDot from 'components/layout/CurrentTimeDot';
 import StyledLink from 'components/layout/StyledLink';
 import { makeStartCase } from 'utils/text';
-import { getQueryParam } from 'utils/url';
+import { useDateQuery } from 'time';
 
-type LinkPropsType = Readonly<{ ID: string; slug: string; type: string }>;
+type LinkPropsType = Readonly<{ slug: string; type: string }>;
 
 type LinksGroupPropsType = Readonly<{
   title: string;
@@ -21,8 +21,7 @@ export function LinksGroup({
   links,
   className,
 }: LinksGroupPropsType) {
-  const dateParam = getQueryParam('date');
-  const dateQueryParam = dateParam ? `?date=${dateParam}` : '';
+  const dateQuery = useDateQuery();
 
   return (
     <div className="flex">
@@ -37,11 +36,8 @@ export function LinksGroup({
       </div>
       <div className="pb-4 md:pb-6">
         {links?.map((link: LinkPropsType) => (
-          <div key={link.ID} className="font-light">
-            <StyledLink
-              href={`/${link.slug}${dateQueryParam}`}
-              name={link.type}
-            />
+          <div key={link.slug} className="font-light">
+            <StyledLink href={`/${link.slug}${dateQuery}`} name={link.type} />
           </div>
         ))}
       </div>

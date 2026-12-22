@@ -1,13 +1,16 @@
 import { Canticle } from './index';
 import { Section } from 'components/mdxOverrides';
-import { getCalendarData } from 'utils/date';
+import { useTemporalState } from 'time';
 
 type BenedictusType = Readonly<{
   antiphon: string;
 }>;
 
 export const Benedictus = ({ antiphon }: BenedictusType) => {
-  const calendar = getCalendarData();
+  const temporal = useTemporalState();
+  if (!temporal) return null;
+
+  const calendar = temporal.calendarDay;
 
   return (
     <>

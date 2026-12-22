@@ -6,7 +6,7 @@ import logo from '../../../public/logo.svg';
 export default function Title() {
   return (
     <div className="flex items-center font-main">
-      <Link href="/" passHref>
+      <Link href="/" passHref prefetch={false}>
         <div>
           <Image
             src={logo}
@@ -18,7 +18,7 @@ export default function Title() {
         </div>
       </Link>
       <div className="ml-2">
-        <Link href="/" passHref>
+        <Link href="/" passHref prefetch={false}>
           <div className="cursor-pointer">
             <h1 className="text-2xl md:text-4xl font-bold hover:text-gray-700 dark:hover:text-red-400">
               {copy.title}

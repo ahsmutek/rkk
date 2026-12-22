@@ -21,15 +21,23 @@ Oficjum is a React application that uses TypeScript and Next.js for its developm
 
 The project adheres to a conventional Next.js application structure, with the src directory housing the primary application code. Below is a quick rundown of the crucial directories and files:
 
-- `src/components`: This directory is the heart of the application. It contains all the React components that are used to build the user interface of the application. Each component is defined in its own TypeScript file. Key components include `Prayer.tsx`, which handles the display of individual prayers, and `PrayerList.tsx`, which manages the list of prayers for the day.
+- `src/components`: This directory is the heart of the application. It contains all the React components that are used to build the user interface of the application. Each component is defined in its own TypeScript file. Key components include `PrayerPage.tsx`, which handles the display of individual prayers, and `PrayersList.tsx`, which manages the list of prayers for the season.
 
-- `src/data`: Contains the data used in the application, such as the liturgical texts and the liturgical calendar. It's divided into several subdirectories based on the liturgical seasons and types of texts.
+- `src/data`: Contains the data used in the application, such as the liturgical texts. It's divided into several subdirectories based on the liturgical seasons and types of texts.
 
-- `src/utils`: This directory contains utility functions and helpers that are used throughout the application. For instance, the `date.ts` file contains functions for handling and formatting dates according to the liturgical calendar.
+- `src/calendar`: Contains the liturgical calendar, one directory per year.
+
+- `src/time`: Holds the current liturgical day and updates open pages when it changes.
+
+- `src/offline` and `src/sw`: Store the whole prayer book on the device and make the application work offline.
+
+- `src/utils`: This directory contains utility functions and helpers that are used throughout the application.
 
 - `src/pages`: This directory contains the pages of the application. The `index.tsx` file is the entry point of the application.
 
 - `public`: This directory contains static files that are served by the application, such as images and icons.
+
+See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for how the application works and [docs/MAINTENANCE.md](docs/MAINTENANCE.md) for how to add prayers, readings, calendar years and rules.
 
 ## Getting Started
 
@@ -37,7 +45,7 @@ To get the application up and running locally, follow these steps:
 
 1. Clone the repository to your local machine.
 2. Navigate to the project directory.
-3. Install the project dependencies by running `npm install`.
+3. Install the project dependencies by running `npx yarn@1.22.22 install`. The project needs Node 24 and uses Yarn 1; `npm install` would ignore `yarn.lock`.
 4. Start the development server by running `npm run dev`.
 
 The application should now be accessible at `http://localhost:3000` in development mode.

@@ -1,6 +1,6 @@
 import { Canticle } from './index';
 import { Section } from 'components/mdxOverrides';
-import { getCalendarData } from 'utils/date';
+import { useTemporalState } from 'time';
 
 type MagnificatType = Readonly<{
   antiphon: string;
@@ -8,7 +8,10 @@ type MagnificatType = Readonly<{
 }>;
 
 export const Magnificat = ({ antiphon, isEve }: MagnificatType) => {
-  const calendar = getCalendarData();
+  const temporal = useTemporalState();
+  if (!temporal) return null;
+
+  const calendar = temporal.calendarDay;
   const getAntiphonToDisplay = () => {
     if (isEve) {
       return calendar?.eve?.antiphon ?? antiphon;

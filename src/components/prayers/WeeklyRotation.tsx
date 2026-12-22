@@ -1,16 +1,13 @@
 import React from 'react';
+import { useTemporalState } from 'time';
 
 type WeeklyRotationType = Readonly<{
-  children: React.ReactChildren[];
+  children: React.ReactNode[];
 }>;
 
 export const WeeklyRotation = ({ children }: WeeklyRotationType) => {
-  const currentDate = new Date();
-  const yearStartDate = new Date(currentDate.getFullYear(), 0, 1);
-  const days = Math.floor(
-    (currentDate.getTime() - yearStartDate.getTime()) / (24 * 60 * 60 * 1000),
-  );
-  const weekNumber = Math.ceil(days / 14);
+  const temporal = useTemporalState();
+  if (!temporal) return null;
 
-  return children[weekNumber % children.length];
+  return <>{children[temporal.rotationIndex % children.length]}</>;
 };

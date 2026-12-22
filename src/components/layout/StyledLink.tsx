@@ -12,7 +12,7 @@ export default function StyledLink({
   internal = true,
 }: LinkPropsType) {
   return internal ? (
-    <Link href={href} passHref>
+    <Link href={href} passHref prefetch={false}>
       <span className="inline-block hover:underline cursor-pointer focus-visible">
         {name}
       </span>

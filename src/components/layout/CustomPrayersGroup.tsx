@@ -1,4 +1,4 @@
-import { getSelectedDate } from 'utils/date';
+import { useTemporalState } from 'time';
 import LinksGroup from 'components/layout/LinksGroup';
 
 export function CustomPrayersGroup({ prayers }) {
@@ -10,9 +10,11 @@ export function CustomPrayersGroup({ prayers }) {
     isRecurring = prayersInGroup[0]?.recurring;
     formattedPrayerDate = prayersInGroup[0]?.date.formatted;
   }
-  const { isoDate: currentISODate } = getSelectedDate();
+  const currentISODate = useTemporalState()?.effectiveDate;
 
-  if (isRecurring) {
+  if (!currentISODate || !prayerISODate) {
+    isToday = false;
+  } else if (isRecurring) {
     const [, prayerMonth, prayerDay] = prayerISODate.split('-');
     const [, currentMonth, currentDay] = currentISODate.split('-');
     isToday = prayerMonth === currentMonth && prayerDay === currentDay;
@@ -20,17 +22,13 @@ export function CustomPrayersGroup({ prayers }) {
     isToday = currentISODate === prayerISODate;
   }
 
-  const links = prayersInGroup.map(prayer => {
-    return { ID: prayer.ID, slug: prayer.slug, type: prayer.type };
-  });
-
   return (
     <LinksGroup
       className="w-40 pb-4 md:pb-6"
       title={title}
       description={formattedPrayerDate ? `(${formattedPrayerDate})` : null}
       isToday={isToday}
-      links={links}
+      links={prayersInGroup}
     />
   );
 }
