@@ -4,6 +4,7 @@ import { Calendar2023 } from './2023';
 import { Calendar2024 } from './2024';
 import { Calendar2025 } from './2025';
 import { Calendar2026 } from './2026';
+import { Calendar2027 } from './2027';
 
 export type CalendarDayType = Readonly<{
   date: string;
@@ -55,4 +56,5 @@ export const calendar: CalendarType = [
   ...Calendar2024,
   ...Calendar2025,
   ...Calendar2026,
+  ...Calendar2027,
 ].flat();

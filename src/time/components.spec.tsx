@@ -4,6 +4,7 @@ import Router from 'next/router';
 import { act, fireEvent, render, screen } from '@testing-library/react';
 import { hydrateRoot } from 'react-dom/client';
 import { DateTime, Settings } from 'luxon';
+import { calendar } from 'calendar/calendar';
 import { CalendarFacade } from 'components/layout/CalendarFacade';
 import { CustomPrayersGroup } from 'components/layout/CustomPrayersGroup';
 import GoBackButton from 'components/layout/GoBackButton';
@@ -121,13 +122,14 @@ describe('day header', () => {
   });
 
   it('can leave a day that the calendar does not cover', () => {
-    jest.setSystemTime(at('2027-01-01T09:00'));
+    const lastDay = DateTime.fromISO(calendar[calendar.length - 1].date);
+    jest.setSystemTime(lastDay.plus({ days: 1, hours: 9 }).toMillis());
     render(<InfoForDayFacade />);
     expect(text()).toContain(copy.notToday);
     expect(screen.getByText('❯').getAttribute('role')).toBeNull();
 
     fireEvent.click(screen.getByText('❮'));
-    expect(text()).toContain('Czwartek, 31 grudnia 2026');
+    expect(text()).toContain(lastDay.setLocale('pl').toFormat('d MMMM yyyy'));
 
     fireEvent.click(screen.getByText('❯'));
     expect(text()).toContain(copy.notToday);
