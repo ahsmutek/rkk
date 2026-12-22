@@ -5,7 +5,7 @@ downloads once. No page uses ISR or runs on a server. All 521 texts work
 offline, and an open page follows the date, Saturday 15:00 and the season by
 itself. Public URLs and prayer texts are unchanged.
 
-Nothing has been committed, pushed or deployed. Before deployment,
+Nothing has been pushed or deployed. Before deployment,
 check a Vercel preview (section 14).
 
 Related: `ARCHITECTURE.md` (design) and `MAINTENANCE.md` (how to add content and
@@ -152,12 +152,15 @@ without JavaScript only the title is shown.
 
 Nothing here was changed.
 
-- **Calendar:** covers 2021-09-01 to 2026-12-31, except 2024-11-05. There is no
-  2027 data, so from 1 January the app shows ordinary-time texts with a notice
-  during Christmastide.
-- `variant` is missing in 2025 and 2026, so octave prayers always show the second
+- **Calendar:** covers 2021-09-01 to 2027-12-31, except 2024-11-05. After the last
+  day the app shows ordinary-time texts with a notice.
+- **Week numbers to check:** 2027-05-24 to 2027-05-29. The Sunday before is week 1,
+  but these days are week 2, except Thursday 2027-05-27, which is week 1. In 2026
+  the same days all kept the Sunday's week.
+- `variant` is missing from 2025 to 2027, so octave prayers always show the second
   alternative, as in the old app. Is that intended?
-- 11 calendar links lead to prayers that do not exist.
+- 14 calendar links lead to texts that do not exist, three of them in 2027:
+  2027-01-13, 2027-02-02 and 2027-12-31. Some contain an unfilled `{letter}`.
 - Seasons to check: 2022-03-01, 2023-04-01, 2023-04-02, 2023-06-01, 2024-05-25.
 - `<Maranatha/>` is used in two vigil texts but does not exist.
 - `narodzenie-panskie-jutrznia.mdx:154` contains a leftover `console.log`.
@@ -232,8 +235,7 @@ produced no ISR routes and one function, and included `sw.js`.
    never opened works offline.
 3. **Check on phones:** update an installed app on iOS and Android, open it offline,
    and leave a prayer open over Saturday 15:00.
-4. **Add the 2027 calendar,** if possible before 1 January.
-5. **After deployment,** watch ISR reads, function calls and `/api/config` for a few
+4. **After deployment,** watch ISR reads, function calls and `/api/config` for a few
    days.
 
 **Readiness:** the code is ready for a preview deployment.

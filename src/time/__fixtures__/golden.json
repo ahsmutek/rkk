@@ -1,5 +1,5 @@
 {
-  "generatedFrom": "ca904f9 src/utils/date.ts executed unmodified",
+  "generatedFrom": "ca904f9 src/utils/date.ts executed unmodified; dates without data later moved from 2027 to 2099",
   "timezone": "Europe/Warsaw",
   "cases": [
     {
@@ -809,15 +809,15 @@
       }
     },
     {
-      "note": "first date without data",
-      "now": "2027-01-01T00:00:00.000+01:00",
-      "epochMs": 1798758000000,
+      "note": "date without data",
+      "now": "2099-01-01T00:00:00.000+01:00",
+      "epochMs": 4070905200000,
       "dateParam": null,
       "selected": {
-        "isoDate": "2027-01-01",
-        "dayOfWeek": "piątek",
+        "isoDate": "2099-01-01",
+        "dayOfWeek": "czwartek",
         "isSundayEve": false,
-        "prettyDate": "piątek, 1 stycznia 2027"
+        "prettyDate": "czwartek, 1 stycznia 2099"
       },
       "calendar": null,
       "listSeason": "ordinary",
@@ -826,14 +826,14 @@
     },
     {
       "note": "Sat eve beyond data",
-      "now": "2027-01-02T15:00:00.000+01:00",
-      "epochMs": 1798898400000,
+      "now": "2099-01-03T15:00:00.000+01:00",
+      "epochMs": 4071132000000,
       "dateParam": null,
       "selected": {
-        "isoDate": "2027-01-03",
+        "isoDate": "2099-01-04",
         "dayOfWeek": "niedziela",
         "isSundayEve": true,
-        "prettyDate": "niedziela, 3 stycznia 2027"
+        "prettyDate": "niedziela, 4 stycznia 2099"
       },
       "calendar": null,
       "listSeason": "ordinary",
@@ -1126,12 +1126,12 @@
       "note": "?date beyond data",
       "now": "2026-12-22T09:00:00.000+01:00",
       "epochMs": 1797926400000,
-      "dateParam": "2027-05-01",
+      "dateParam": "2099-05-01",
       "selected": {
-        "isoDate": "2027-05-01",
-        "dayOfWeek": "sobota",
+        "isoDate": "2099-05-01",
+        "dayOfWeek": "piątek",
         "isSundayEve": false,
-        "prettyDate": "sobota, 1 maja 2027"
+        "prettyDate": "piątek, 1 maja 2099"
       },
       "calendar": null,
       "listSeason": "ordinary",

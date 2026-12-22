@@ -58,7 +58,7 @@ describe('list of prayers', () => {
     ['2026-04-01', []], // the calendar's pascha season has no texts
     ['2026-04-15', ['easter']],
     ['2026-05-20', ['pentecost']],
-    ['2027-05-20', ['ordinary']], // not in the calendar
+    ['2099-05-20', ['ordinary']], // not in the calendar
   ])('on %s holds the texts of %j', (date, seasons) => {
     openAt('2026-12-22T09:00', `?date=${date}`);
 
