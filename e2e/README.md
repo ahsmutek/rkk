@@ -12,7 +12,7 @@ cd e2e && npm ci && npx playwright install chromium
 | Command (in `e2e/`)      | What                                         |
 | ------------------------ | -------------------------------------------- |
 | `npm test`               | the lasting suite (also `yarn test:e2e`)     |
-| `npm run test:migration` | comparison with, and upgrade from, `ca904f9` |
+| `npm run test:migration` | comparison with, and upgrade from, `3b11dc8` |
 
 One file: `npm test -- state` or `npm run test:migration -- upgrade` (part of the path).
 One test: `E2E_ONLY='reading position' npm test -- state`.
@@ -37,12 +37,12 @@ editing or adding prayers and calendar years needs no change here.
   a tab two releases behind; a network that never answers; a reload during the
   first activation.
 
-**Migration** (`migration/`). Builds the previous release into `.out/baseline-ca904f9`
+**Migration** (`migration/`). Builds the previous release into `.out/baseline-3b11dc8`
 (`git archive`, its lockfile; needs the network once) or uses `E2E_BASELINE_DIR`.
 It compares every text, a set of pages (text, links, pixels), stored settings, old
 addresses and the API; upgrades a real installation of the old worker, also with a
 full disk; and measures before and after (`.out/results`; run alone, after the rest). It assumes the texts and
-calendar are still those of `ca904f9`: after content is edited its differences are
+calendar are still those of `3b11dc8`: after content is edited its differences are
 expected, and the suite has done its job.
 
 ## By hand

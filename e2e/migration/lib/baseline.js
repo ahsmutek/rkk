@@ -5,7 +5,7 @@ const path = require('path');
 const { OUT, REPO } = require('../../lib/env');
 const { run } = require('../../lib/build');
 
-const COMMIT = 'ca904f9';
+const COMMIT = '3b11dc8';
 const BASELINE_PORT = 4112;
 const BASELINE_BASE = `http://localhost:${BASELINE_PORT}`;
 /** Set by run.js once prepared; may name a prebuilt copy from the start. */
