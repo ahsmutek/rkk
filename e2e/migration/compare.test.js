@@ -105,6 +105,10 @@ const clean = page => ({
       .replace(/^\/czytania\//, 'czytania/')
       .replace(/\?date=.*$/, ''),
   ]),
+  // Each version of Next.js computes the hash in a file name in its own way.
+  images: page.images.map(src =>
+    src.replace(/^(\/_next\/static\/media\/[^/.]+)\.[^/.]+\./, '$1.'),
+  ),
   headings: page.headings.map(normalize),
   buttons: page.buttons.map(normalize),
   text: normalize(page.text),

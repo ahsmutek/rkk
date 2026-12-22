@@ -16,7 +16,6 @@ const SOURCES = [
   'tsconfig.json',
   'postcss.config.js',
   'tailwind.config.js',
-  'babel.config.json',
   '.eslintrc.json',
   'next-env.d.ts',
 ];
