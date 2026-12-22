@@ -1,10 +1,12 @@
 import { V, R } from './index';
-import { getCalendarData } from 'utils/date';
+import { useTemporalState } from 'time';
 
 export const OpeningVersicle = () => {
-  const calendar = getCalendarData();
-  const displayAlleluia =
-    calendar?.season !== 'lent' && calendar?.season !== 'pascha';
+  const temporal = useTemporalState();
+  if (!temporal) return null;
+
+  const { season } = temporal;
+  const displayAlleluia = season !== 'lent' && season !== 'pascha';
 
   return (
     <>

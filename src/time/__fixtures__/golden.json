@@ -1,0 +1,1350 @@
+{
+  "generatedFrom": "ca904f9 src/utils/date.ts executed unmodified",
+  "timezone": "Europe/Warsaw",
+  "cases": [
+    {
+      "note": "weekday morning",
+      "now": "2026-12-22T09:00:00.000+01:00",
+      "epochMs": 1797926400000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2026-12-22",
+        "dayOfWeek": "wtorek",
+        "isSundayEve": false,
+        "prettyDate": "wtorek, 22 grudnia 2026"
+      },
+      "calendar": {
+        "date": "2026-12-22",
+        "season": "advent",
+        "week": 2,
+        "dayOfWeek": "wtorek"
+      },
+      "listSeason": "advent",
+      "getCurrentSeason": "advent",
+      "header": {
+        "date": "2026-12-22",
+        "season": "advent",
+        "week": 2,
+        "dayOfWeek": "wtorek"
+      }
+    },
+    {
+      "note": "Saturday before eve",
+      "now": "2026-09-05T14:59:59.000+02:00",
+      "epochMs": 1788613199000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2026-09-05",
+        "dayOfWeek": "sobota",
+        "isSundayEve": false,
+        "prettyDate": "sobota, 5 września 2026"
+      },
+      "calendar": {
+        "date": "2026-09-05",
+        "season": "ordinary",
+        "week": 2,
+        "dayOfWeek": "sobota"
+      },
+      "listSeason": "ordinary",
+      "getCurrentSeason": "ordinary",
+      "header": {
+        "date": "2026-09-05",
+        "season": "ordinary",
+        "week": 2,
+        "dayOfWeek": "sobota"
+      }
+    },
+    {
+      "note": "Saturday eve boundary",
+      "now": "2026-09-05T15:00:00.000+02:00",
+      "epochMs": 1788613200000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2026-09-06",
+        "dayOfWeek": "niedziela",
+        "isSundayEve": true,
+        "prettyDate": "niedziela, 6 września 2026"
+      },
+      "calendar": {
+        "date": "2026-09-06",
+        "season": "ordinary",
+        "week": 1,
+        "dayOfWeek": "niedziela"
+      },
+      "listSeason": "ordinary",
+      "getCurrentSeason": "ordinary",
+      "header": {
+        "date": "2026-09-05",
+        "season": "ordinary",
+        "week": 2,
+        "dayOfWeek": "sobota"
+      }
+    },
+    {
+      "note": "Saturday just after boundary",
+      "now": "2026-09-05T15:00:01.000+02:00",
+      "epochMs": 1788613201000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2026-09-06",
+        "dayOfWeek": "niedziela",
+        "isSundayEve": true,
+        "prettyDate": "niedziela, 6 września 2026"
+      },
+      "calendar": {
+        "date": "2026-09-06",
+        "season": "ordinary",
+        "week": 1,
+        "dayOfWeek": "niedziela"
+      },
+      "listSeason": "ordinary",
+      "getCurrentSeason": "ordinary",
+      "header": {
+        "date": "2026-09-05",
+        "season": "ordinary",
+        "week": 2,
+        "dayOfWeek": "sobota"
+      }
+    },
+    {
+      "note": "Saturday last second",
+      "now": "2026-09-05T23:59:59.000+02:00",
+      "epochMs": 1788645599000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2026-09-06",
+        "dayOfWeek": "niedziela",
+        "isSundayEve": true,
+        "prettyDate": "niedziela, 6 września 2026"
+      },
+      "calendar": {
+        "date": "2026-09-06",
+        "season": "ordinary",
+        "week": 1,
+        "dayOfWeek": "niedziela"
+      },
+      "listSeason": "ordinary",
+      "getCurrentSeason": "ordinary",
+      "header": {
+        "date": "2026-09-05",
+        "season": "ordinary",
+        "week": 2,
+        "dayOfWeek": "sobota"
+      }
+    },
+    {
+      "note": "Sunday midnight, no change vs eve",
+      "now": "2026-09-06T00:00:00.000+02:00",
+      "epochMs": 1788645600000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2026-09-06",
+        "dayOfWeek": "niedziela",
+        "isSundayEve": false,
+        "prettyDate": "niedziela, 6 września 2026"
+      },
+      "calendar": {
+        "date": "2026-09-06",
+        "season": "ordinary",
+        "week": 1,
+        "dayOfWeek": "niedziela"
+      },
+      "listSeason": "ordinary",
+      "getCurrentSeason": "ordinary",
+      "header": {
+        "date": "2026-09-06",
+        "season": "ordinary",
+        "week": 1,
+        "dayOfWeek": "niedziela"
+      }
+    },
+    {
+      "note": "Sunday 15:00 not an eve",
+      "now": "2026-09-06T15:00:00.000+02:00",
+      "epochMs": 1788699600000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2026-09-06",
+        "dayOfWeek": "niedziela",
+        "isSundayEve": false,
+        "prettyDate": "niedziela, 6 września 2026"
+      },
+      "calendar": {
+        "date": "2026-09-06",
+        "season": "ordinary",
+        "week": 1,
+        "dayOfWeek": "niedziela"
+      },
+      "listSeason": "ordinary",
+      "getCurrentSeason": "ordinary",
+      "header": {
+        "date": "2026-09-06",
+        "season": "ordinary",
+        "week": 1,
+        "dayOfWeek": "niedziela"
+      }
+    },
+    {
+      "note": "Sunday last second",
+      "now": "2026-09-06T23:59:59.000+02:00",
+      "epochMs": 1788731999000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2026-09-06",
+        "dayOfWeek": "niedziela",
+        "isSundayEve": false,
+        "prettyDate": "niedziela, 6 września 2026"
+      },
+      "calendar": {
+        "date": "2026-09-06",
+        "season": "ordinary",
+        "week": 1,
+        "dayOfWeek": "niedziela"
+      },
+      "listSeason": "ordinary",
+      "getCurrentSeason": "ordinary",
+      "header": {
+        "date": "2026-09-06",
+        "season": "ordinary",
+        "week": 1,
+        "dayOfWeek": "niedziela"
+      }
+    },
+    {
+      "note": "Monday midnight, week change of weekday",
+      "now": "2026-09-07T00:00:00.000+02:00",
+      "epochMs": 1788732000000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2026-09-07",
+        "dayOfWeek": "poniedziałek",
+        "isSundayEve": false,
+        "prettyDate": "poniedziałek, 7 września 2026"
+      },
+      "calendar": {
+        "date": "2026-09-07",
+        "season": "ordinary",
+        "week": 1,
+        "dayOfWeek": "poniedziałek"
+      },
+      "listSeason": "ordinary",
+      "getCurrentSeason": "ordinary",
+      "header": {
+        "date": "2026-09-07",
+        "season": "ordinary",
+        "week": 1,
+        "dayOfWeek": "poniedziałek"
+      }
+    },
+    {
+      "note": "ordinary>advent: Sat 14:59:59",
+      "now": "2026-11-28T14:59:59.000+01:00",
+      "epochMs": 1795874399000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2026-11-28",
+        "dayOfWeek": "sobota",
+        "isSundayEve": false,
+        "prettyDate": "sobota, 28 listopada 2026"
+      },
+      "calendar": {
+        "date": "2026-11-28",
+        "season": "ordinary",
+        "week": 2,
+        "dayOfWeek": "sobota"
+      },
+      "listSeason": "ordinary",
+      "getCurrentSeason": "ordinary",
+      "header": {
+        "date": "2026-11-28",
+        "season": "ordinary",
+        "week": 2,
+        "dayOfWeek": "sobota"
+      }
+    },
+    {
+      "note": "ordinary>advent: Sat 15:00",
+      "now": "2026-11-28T15:00:00.000+01:00",
+      "epochMs": 1795874400000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2026-11-29",
+        "dayOfWeek": "niedziela",
+        "isSundayEve": true,
+        "prettyDate": "niedziela, 29 listopada 2026"
+      },
+      "calendar": {
+        "date": "2026-11-29",
+        "season": "advent",
+        "week": 1,
+        "dayOfWeek": "niedziela"
+      },
+      "listSeason": "advent",
+      "getCurrentSeason": "advent",
+      "header": {
+        "date": "2026-11-28",
+        "season": "ordinary",
+        "week": 2,
+        "dayOfWeek": "sobota"
+      }
+    },
+    {
+      "note": "advent>christmas: Thu 23:59:59",
+      "now": "2026-12-24T23:59:59.000+01:00",
+      "epochMs": 1798153199000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2026-12-24",
+        "dayOfWeek": "czwartek",
+        "isSundayEve": false,
+        "prettyDate": "czwartek, 24 grudnia 2026"
+      },
+      "calendar": {
+        "date": "2026-12-24",
+        "season": "advent",
+        "week": 2,
+        "dayOfWeek": "czwartek"
+      },
+      "listSeason": "advent",
+      "getCurrentSeason": "advent",
+      "header": {
+        "date": "2026-12-24",
+        "season": "advent",
+        "week": 2,
+        "dayOfWeek": "czwartek"
+      }
+    },
+    {
+      "note": "advent>christmas: Fri 00:00",
+      "now": "2026-12-25T00:00:00.000+01:00",
+      "epochMs": 1798153200000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2026-12-25",
+        "dayOfWeek": "piątek",
+        "isSundayEve": false,
+        "prettyDate": "piątek, 25 grudnia 2026"
+      },
+      "calendar": {
+        "date": "2026-12-25",
+        "season": "christmas",
+        "week": 1,
+        "dayOfWeek": "piątek"
+      },
+      "listSeason": "christmas",
+      "getCurrentSeason": "christmas",
+      "header": {
+        "date": "2026-12-25",
+        "season": "christmas",
+        "week": 1,
+        "dayOfWeek": "piątek"
+      }
+    },
+    {
+      "note": "christmas>ordinary before",
+      "now": "2026-02-02T23:59:59.000+01:00",
+      "epochMs": 1770073199000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2026-02-02",
+        "dayOfWeek": "poniedziałek",
+        "isSundayEve": false,
+        "prettyDate": "poniedziałek, 2 lutego 2026"
+      },
+      "calendar": {
+        "date": "2026-02-02",
+        "season": "christmas",
+        "week": 2,
+        "dayOfWeek": "poniedziałek"
+      },
+      "listSeason": "christmas",
+      "getCurrentSeason": "christmas",
+      "header": {
+        "date": "2026-02-02",
+        "season": "christmas",
+        "week": 2,
+        "dayOfWeek": "poniedziałek"
+      }
+    },
+    {
+      "note": "christmas>ordinary",
+      "now": "2026-02-03T00:00:00.000+01:00",
+      "epochMs": 1770073200000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2026-02-03",
+        "dayOfWeek": "wtorek",
+        "isSundayEve": false,
+        "prettyDate": "wtorek, 3 lutego 2026"
+      },
+      "calendar": {
+        "date": "2026-02-03",
+        "season": "ordinary",
+        "week": 2,
+        "dayOfWeek": "wtorek"
+      },
+      "listSeason": "ordinary",
+      "getCurrentSeason": "ordinary",
+      "header": {
+        "date": "2026-02-03",
+        "season": "ordinary",
+        "week": 2,
+        "dayOfWeek": "wtorek"
+      }
+    },
+    {
+      "note": "ordinary>lent before",
+      "now": "2026-02-17T23:59:59.000+01:00",
+      "epochMs": 1771369199000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2026-02-17",
+        "dayOfWeek": "wtorek",
+        "isSundayEve": false,
+        "prettyDate": "wtorek, 17 lutego 2026"
+      },
+      "calendar": {
+        "date": "2026-02-17",
+        "season": "ordinary",
+        "week": 2,
+        "dayOfWeek": "wtorek"
+      },
+      "listSeason": "ordinary",
+      "getCurrentSeason": "ordinary",
+      "header": {
+        "date": "2026-02-17",
+        "season": "ordinary",
+        "week": 2,
+        "dayOfWeek": "wtorek"
+      }
+    },
+    {
+      "note": "ordinary>lent",
+      "now": "2026-02-18T00:00:00.000+01:00",
+      "epochMs": 1771369200000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2026-02-18",
+        "dayOfWeek": "środa",
+        "isSundayEve": false,
+        "prettyDate": "środa, 18 lutego 2026"
+      },
+      "calendar": {
+        "date": "2026-02-18",
+        "season": "lent",
+        "week": 1,
+        "dayOfWeek": "środa"
+      },
+      "listSeason": "lent",
+      "getCurrentSeason": "lent",
+      "header": {
+        "date": "2026-02-18",
+        "season": "lent",
+        "week": 1,
+        "dayOfWeek": "środa"
+      }
+    },
+    {
+      "note": "lent>pascha Sat 14:59:59 (no DST effect yet)",
+      "now": "2026-03-28T14:59:59.000+01:00",
+      "epochMs": 1774706399000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2026-03-28",
+        "dayOfWeek": "sobota",
+        "isSundayEve": false,
+        "prettyDate": "sobota, 28 marca 2026"
+      },
+      "calendar": {
+        "date": "2026-03-28",
+        "season": "lent",
+        "week": 1,
+        "dayOfWeek": "sobota"
+      },
+      "listSeason": "lent",
+      "getCurrentSeason": "lent",
+      "header": {
+        "date": "2026-03-28",
+        "season": "lent",
+        "week": 1,
+        "dayOfWeek": "sobota"
+      }
+    },
+    {
+      "note": "lent>pascha Sat 15:00",
+      "now": "2026-03-28T15:00:00.000+01:00",
+      "epochMs": 1774706400000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2026-03-29",
+        "dayOfWeek": "niedziela",
+        "isSundayEve": true,
+        "prettyDate": "niedziela, 29 marca 2026"
+      },
+      "calendar": {
+        "date": "2026-03-29",
+        "season": "pascha",
+        "week": 1,
+        "dayOfWeek": "niedziela"
+      },
+      "listSeason": "pascha",
+      "getCurrentSeason": "pascha",
+      "header": {
+        "date": "2026-03-28",
+        "season": "lent",
+        "week": 1,
+        "dayOfWeek": "sobota"
+      }
+    },
+    {
+      "note": "DST start day before jump",
+      "now": "2026-03-29T01:59:59.000+01:00",
+      "epochMs": 1774745999000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2026-03-29",
+        "dayOfWeek": "niedziela",
+        "isSundayEve": false,
+        "prettyDate": "niedziela, 29 marca 2026"
+      },
+      "calendar": {
+        "date": "2026-03-29",
+        "season": "pascha",
+        "week": 1,
+        "dayOfWeek": "niedziela"
+      },
+      "listSeason": "pascha",
+      "getCurrentSeason": "pascha",
+      "header": {
+        "date": "2026-03-29",
+        "season": "pascha",
+        "week": 1,
+        "dayOfWeek": "niedziela"
+      }
+    },
+    {
+      "note": "DST start day after jump",
+      "now": "2026-03-29T03:00:00.000+02:00",
+      "epochMs": 1774746000000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2026-03-29",
+        "dayOfWeek": "niedziela",
+        "isSundayEve": false,
+        "prettyDate": "niedziela, 29 marca 2026"
+      },
+      "calendar": {
+        "date": "2026-03-29",
+        "season": "pascha",
+        "week": 1,
+        "dayOfWeek": "niedziela"
+      },
+      "listSeason": "pascha",
+      "getCurrentSeason": "pascha",
+      "header": {
+        "date": "2026-03-29",
+        "season": "pascha",
+        "week": 1,
+        "dayOfWeek": "niedziela"
+      }
+    },
+    {
+      "note": "pascha>easter Sat 14:59:59",
+      "now": "2026-04-04T14:59:59.000+02:00",
+      "epochMs": 1775307599000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2026-04-04",
+        "dayOfWeek": "sobota",
+        "isSundayEve": false,
+        "prettyDate": "sobota, 4 kwietnia 2026"
+      },
+      "calendar": {
+        "date": "2026-04-04",
+        "season": "pascha",
+        "week": 1,
+        "dayOfWeek": "sobota"
+      },
+      "listSeason": "pascha",
+      "getCurrentSeason": "pascha",
+      "header": {
+        "date": "2026-04-04",
+        "season": "pascha",
+        "week": 1,
+        "dayOfWeek": "sobota"
+      }
+    },
+    {
+      "note": "pascha>easter Sat 15:00",
+      "now": "2026-04-04T15:00:00.000+02:00",
+      "epochMs": 1775307600000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2026-04-05",
+        "dayOfWeek": "niedziela",
+        "isSundayEve": true,
+        "prettyDate": "niedziela, 5 kwietnia 2026"
+      },
+      "calendar": {
+        "date": "2026-04-05",
+        "season": "easter",
+        "week": 2,
+        "dayOfWeek": "niedziela"
+      },
+      "listSeason": "easter",
+      "getCurrentSeason": "easter",
+      "header": {
+        "date": "2026-04-04",
+        "season": "pascha",
+        "week": 1,
+        "dayOfWeek": "sobota"
+      }
+    },
+    {
+      "note": "easter>pentecost before",
+      "now": "2026-05-13T23:59:59.000+02:00",
+      "epochMs": 1778709599000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2026-05-13",
+        "dayOfWeek": "środa",
+        "isSundayEve": false,
+        "prettyDate": "środa, 13 maja 2026"
+      },
+      "calendar": {
+        "date": "2026-05-13",
+        "season": "easter",
+        "week": 2,
+        "dayOfWeek": "środa"
+      },
+      "listSeason": "easter",
+      "getCurrentSeason": "easter",
+      "header": {
+        "date": "2026-05-13",
+        "season": "easter",
+        "week": 2,
+        "dayOfWeek": "środa"
+      }
+    },
+    {
+      "note": "easter>pentecost",
+      "now": "2026-05-14T00:00:00.000+02:00",
+      "epochMs": 1778709600000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2026-05-14",
+        "dayOfWeek": "czwartek",
+        "isSundayEve": false,
+        "prettyDate": "czwartek, 14 maja 2026"
+      },
+      "calendar": {
+        "date": "2026-05-14",
+        "season": "pentecost",
+        "week": 2,
+        "dayOfWeek": "czwartek"
+      },
+      "listSeason": "pentecost",
+      "getCurrentSeason": "pentecost",
+      "header": {
+        "date": "2026-05-14",
+        "season": "pentecost",
+        "week": 2,
+        "dayOfWeek": "czwartek"
+      }
+    },
+    {
+      "note": "pentecost>ordinary Sun 23:59:59",
+      "now": "2026-05-31T23:59:59.000+02:00",
+      "epochMs": 1780264799000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2026-05-31",
+        "dayOfWeek": "niedziela",
+        "isSundayEve": false,
+        "prettyDate": "niedziela, 31 maja 2026"
+      },
+      "calendar": {
+        "date": "2026-05-31",
+        "season": "pentecost",
+        "week": 1,
+        "dayOfWeek": "niedziela"
+      },
+      "listSeason": "pentecost",
+      "getCurrentSeason": "pentecost",
+      "header": {
+        "date": "2026-05-31",
+        "season": "pentecost",
+        "week": 1,
+        "dayOfWeek": "niedziela"
+      }
+    },
+    {
+      "note": "pentecost>ordinary Mon",
+      "now": "2026-06-01T00:00:00.000+02:00",
+      "epochMs": 1780264800000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2026-06-01",
+        "dayOfWeek": "poniedziałek",
+        "isSundayEve": false,
+        "prettyDate": "poniedziałek, 1 czerwca 2026"
+      },
+      "calendar": {
+        "date": "2026-06-01",
+        "season": "ordinary",
+        "week": 1,
+        "dayOfWeek": "poniedziałek"
+      },
+      "listSeason": "ordinary",
+      "getCurrentSeason": "ordinary",
+      "header": {
+        "date": "2026-06-01",
+        "season": "ordinary",
+        "week": 1,
+        "dayOfWeek": "poniedziałek"
+      }
+    },
+    {
+      "note": "Sat eve before DST end",
+      "now": "2026-10-24T15:00:00.000+02:00",
+      "epochMs": 1792846800000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2026-10-25",
+        "dayOfWeek": "niedziela",
+        "isSundayEve": true,
+        "prettyDate": "niedziela, 25 października 2026"
+      },
+      "calendar": {
+        "date": "2026-10-25",
+        "season": "ordinary",
+        "week": 2,
+        "dayOfWeek": "niedziela"
+      },
+      "listSeason": "ordinary",
+      "getCurrentSeason": "ordinary",
+      "header": {
+        "date": "2026-10-24",
+        "season": "ordinary",
+        "week": 1,
+        "dayOfWeek": "sobota"
+      }
+    },
+    {
+      "note": "DST end day, first 02:30 (CEST)",
+      "now": "2026-10-25T02:30:00.000+02:00",
+      "epochMs": 1792888200000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2026-10-25",
+        "dayOfWeek": "niedziela",
+        "isSundayEve": false,
+        "prettyDate": "niedziela, 25 października 2026"
+      },
+      "calendar": {
+        "date": "2026-10-25",
+        "season": "ordinary",
+        "week": 2,
+        "dayOfWeek": "niedziela"
+      },
+      "listSeason": "ordinary",
+      "getCurrentSeason": "ordinary",
+      "header": {
+        "date": "2026-10-25",
+        "season": "ordinary",
+        "week": 2,
+        "dayOfWeek": "niedziela"
+      }
+    },
+    {
+      "note": "DST end day, second 02:30 (CET)",
+      "now": "2026-10-25T02:30:00.000+01:00",
+      "epochMs": 1792891800000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2026-10-25",
+        "dayOfWeek": "niedziela",
+        "isSundayEve": false,
+        "prettyDate": "niedziela, 25 października 2026"
+      },
+      "calendar": {
+        "date": "2026-10-25",
+        "season": "ordinary",
+        "week": 2,
+        "dayOfWeek": "niedziela"
+      },
+      "listSeason": "ordinary",
+      "getCurrentSeason": "ordinary",
+      "header": {
+        "date": "2026-10-25",
+        "season": "ordinary",
+        "week": 2,
+        "dayOfWeek": "niedziela"
+      }
+    },
+    {
+      "note": "year end within data: last day",
+      "now": "2026-12-31T23:59:59.000+01:00",
+      "epochMs": 1798757999000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2026-12-31",
+        "dayOfWeek": "czwartek",
+        "isSundayEve": false,
+        "prettyDate": "czwartek, 31 grudnia 2026"
+      },
+      "calendar": {
+        "date": "2026-12-31",
+        "season": "christmas",
+        "week": 2,
+        "dayOfWeek": "czwartek"
+      },
+      "listSeason": "christmas",
+      "getCurrentSeason": "christmas",
+      "header": {
+        "date": "2026-12-31",
+        "season": "christmas",
+        "week": 2,
+        "dayOfWeek": "czwartek"
+      }
+    },
+    {
+      "note": "first date without data",
+      "now": "2027-01-01T00:00:00.000+01:00",
+      "epochMs": 1798758000000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2027-01-01",
+        "dayOfWeek": "piątek",
+        "isSundayEve": false,
+        "prettyDate": "piątek, 1 stycznia 2027"
+      },
+      "calendar": null,
+      "listSeason": "ordinary",
+      "getCurrentSeason": "ordinary",
+      "header": null
+    },
+    {
+      "note": "Sat eve beyond data",
+      "now": "2027-01-02T15:00:00.000+01:00",
+      "epochMs": 1798898400000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2027-01-03",
+        "dayOfWeek": "niedziela",
+        "isSundayEve": true,
+        "prettyDate": "niedziela, 3 stycznia 2027"
+      },
+      "calendar": null,
+      "listSeason": "ordinary",
+      "getCurrentSeason": "ordinary",
+      "header": null
+    },
+    {
+      "note": "year change 2025>2026",
+      "now": "2026-01-01T00:00:00.000+01:00",
+      "epochMs": 1767222000000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2026-01-01",
+        "dayOfWeek": "czwartek",
+        "isSundayEve": false,
+        "prettyDate": "czwartek, 1 stycznia 2026"
+      },
+      "calendar": {
+        "date": "2026-01-01",
+        "season": "christmas",
+        "week": 2,
+        "dayOfWeek": "czwartek"
+      },
+      "listSeason": "christmas",
+      "getCurrentSeason": "christmas",
+      "header": {
+        "date": "2026-01-01",
+        "season": "christmas",
+        "week": 2,
+        "dayOfWeek": "czwartek"
+      }
+    },
+    {
+      "note": "calendar gap day",
+      "now": "2024-11-05T12:00:00.000+01:00",
+      "epochMs": 1730804400000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2024-11-05",
+        "dayOfWeek": "wtorek",
+        "isSundayEve": false,
+        "prettyDate": "wtorek, 5 listopada 2024"
+      },
+      "calendar": null,
+      "listSeason": "ordinary",
+      "getCurrentSeason": "ordinary",
+      "header": null
+    },
+    {
+      "note": "before first entry",
+      "now": "2021-08-31T12:00:00.000+02:00",
+      "epochMs": 1630404000000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2021-08-31",
+        "dayOfWeek": "wtorek",
+        "isSundayEve": false,
+        "prettyDate": "wtorek, 31 sierpnia 2021"
+      },
+      "calendar": null,
+      "listSeason": "ordinary",
+      "getCurrentSeason": "ordinary",
+      "header": null
+    },
+    {
+      "note": "one-day christmas entry in ordinary (data as-is)",
+      "now": "2022-03-01T12:00:00.000+01:00",
+      "epochMs": 1646132400000,
+      "dateParam": null,
+      "selected": {
+        "isoDate": "2022-03-01",
+        "dayOfWeek": "wtorek",
+        "isSundayEve": false,
+        "prettyDate": "wtorek, 1 marca 2022"
+      },
+      "calendar": {
+        "date": "2022-03-01",
+        "season": "christmas",
+        "week": 2,
+        "dayOfWeek": "wtorek"
+      },
+      "listSeason": "christmas",
+      "getCurrentSeason": "christmas",
+      "header": {
+        "date": "2022-03-01",
+        "season": "christmas",
+        "week": 2,
+        "dayOfWeek": "wtorek"
+      }
+    },
+    {
+      "note": "?date valid weekday other season",
+      "now": "2026-12-22T09:00:00.000+01:00",
+      "epochMs": 1797926400000,
+      "dateParam": "2026-03-04",
+      "selected": {
+        "isoDate": "2026-03-04",
+        "dayOfWeek": "środa",
+        "isSundayEve": false,
+        "prettyDate": "środa, 4 marca 2026"
+      },
+      "calendar": {
+        "date": "2026-03-04",
+        "season": "lent",
+        "week": 2,
+        "dayOfWeek": "środa"
+      },
+      "listSeason": "lent",
+      "getCurrentSeason": "lent",
+      "header": {
+        "date": "2026-03-04",
+        "season": "lent",
+        "week": 2,
+        "dayOfWeek": "środa"
+      }
+    },
+    {
+      "note": "?date Saturday, now Tuesday",
+      "now": "2026-12-22T16:00:00.000+01:00",
+      "epochMs": 1797951600000,
+      "dateParam": "2026-11-28",
+      "selected": {
+        "isoDate": "2026-11-28",
+        "dayOfWeek": "sobota",
+        "isSundayEve": false,
+        "prettyDate": "sobota, 28 listopada 2026"
+      },
+      "calendar": {
+        "date": "2026-11-28",
+        "season": "ordinary",
+        "week": 2,
+        "dayOfWeek": "sobota"
+      },
+      "listSeason": "ordinary",
+      "getCurrentSeason": "ordinary",
+      "header": {
+        "date": "2026-11-28",
+        "season": "ordinary",
+        "week": 2,
+        "dayOfWeek": "sobota"
+      }
+    },
+    {
+      "note": "?date Saturday while now is Saturday eve",
+      "now": "2026-09-05T16:00:00.000+02:00",
+      "epochMs": 1788616800000,
+      "dateParam": "2026-11-28",
+      "selected": {
+        "isoDate": "2026-11-28",
+        "dayOfWeek": "sobota",
+        "isSundayEve": false,
+        "prettyDate": "sobota, 28 listopada 2026"
+      },
+      "calendar": {
+        "date": "2026-11-28",
+        "season": "ordinary",
+        "week": 2,
+        "dayOfWeek": "sobota"
+      },
+      "listSeason": "ordinary",
+      "getCurrentSeason": "ordinary",
+      "header": {
+        "date": "2026-11-28",
+        "season": "ordinary",
+        "week": 2,
+        "dayOfWeek": "sobota"
+      }
+    },
+    {
+      "note": "?date Saturday T14:59",
+      "now": "2026-12-22T09:00:00.000+01:00",
+      "epochMs": 1797926400000,
+      "dateParam": "2026-11-28T14:59",
+      "selected": {
+        "isoDate": "2026-11-28",
+        "dayOfWeek": "sobota",
+        "isSundayEve": false,
+        "prettyDate": "sobota, 28 listopada 2026"
+      },
+      "calendar": {
+        "date": "2026-11-28",
+        "season": "ordinary",
+        "week": 2,
+        "dayOfWeek": "sobota"
+      },
+      "listSeason": "ordinary",
+      "getCurrentSeason": "ordinary",
+      "header": {
+        "date": "2026-11-28",
+        "season": "ordinary",
+        "week": 2,
+        "dayOfWeek": "sobota"
+      }
+    },
+    {
+      "note": "?date Saturday T16:00 (dot/list split)",
+      "now": "2026-12-22T09:00:00.000+01:00",
+      "epochMs": 1797926400000,
+      "dateParam": "2026-11-28T16:00",
+      "selected": {
+        "isoDate": "2026-11-29",
+        "dayOfWeek": "niedziela",
+        "isSundayEve": true,
+        "prettyDate": "niedziela, 29 listopada 2026"
+      },
+      "calendar": {
+        "date": "2026-11-28",
+        "season": "ordinary",
+        "week": 2,
+        "dayOfWeek": "sobota"
+      },
+      "listSeason": "ordinary",
+      "getCurrentSeason": "advent",
+      "header": {
+        "date": "2026-11-28",
+        "season": "ordinary",
+        "week": 2,
+        "dayOfWeek": "sobota"
+      }
+    },
+    {
+      "note": "?date Sunday season start",
+      "now": "2026-12-22T09:00:00.000+01:00",
+      "epochMs": 1797926400000,
+      "dateParam": "2026-11-29",
+      "selected": {
+        "isoDate": "2026-11-29",
+        "dayOfWeek": "niedziela",
+        "isSundayEve": false,
+        "prettyDate": "niedziela, 29 listopada 2026"
+      },
+      "calendar": {
+        "date": "2026-11-29",
+        "season": "advent",
+        "week": 1,
+        "dayOfWeek": "niedziela"
+      },
+      "listSeason": "advent",
+      "getCurrentSeason": "advent",
+      "header": {
+        "date": "2026-11-29",
+        "season": "advent",
+        "week": 1,
+        "dayOfWeek": "niedziela"
+      }
+    },
+    {
+      "note": "?date pascha",
+      "now": "2026-12-22T09:00:00.000+01:00",
+      "epochMs": 1797926400000,
+      "dateParam": "2026-04-01",
+      "selected": {
+        "isoDate": "2026-04-01",
+        "dayOfWeek": "środa",
+        "isSundayEve": false,
+        "prettyDate": "środa, 1 kwietnia 2026"
+      },
+      "calendar": {
+        "date": "2026-04-01",
+        "season": "pascha",
+        "week": 1,
+        "dayOfWeek": "środa"
+      },
+      "listSeason": "pascha",
+      "getCurrentSeason": "pascha",
+      "header": {
+        "date": "2026-04-01",
+        "season": "pascha",
+        "week": 1,
+        "dayOfWeek": "środa"
+      }
+    },
+    {
+      "note": "?date gap day",
+      "now": "2026-12-22T09:00:00.000+01:00",
+      "epochMs": 1797926400000,
+      "dateParam": "2024-11-05",
+      "selected": {
+        "isoDate": "2024-11-05",
+        "dayOfWeek": "wtorek",
+        "isSundayEve": false,
+        "prettyDate": "wtorek, 5 listopada 2024"
+      },
+      "calendar": null,
+      "listSeason": "ordinary",
+      "getCurrentSeason": "ordinary",
+      "header": null
+    },
+    {
+      "note": "?date beyond data",
+      "now": "2026-12-22T09:00:00.000+01:00",
+      "epochMs": 1797926400000,
+      "dateParam": "2027-05-01",
+      "selected": {
+        "isoDate": "2027-05-01",
+        "dayOfWeek": "sobota",
+        "isSundayEve": false,
+        "prettyDate": "sobota, 1 maja 2027"
+      },
+      "calendar": null,
+      "listSeason": "ordinary",
+      "getCurrentSeason": "ordinary",
+      "header": null
+    },
+    {
+      "note": "?date garbage, weekday",
+      "now": "2026-12-22T09:00:00.000+01:00",
+      "epochMs": 1797926400000,
+      "dateParam": "foo",
+      "selected": {
+        "isoDate": "2026-12-22",
+        "dayOfWeek": "wtorek",
+        "isSundayEve": false,
+        "prettyDate": "wtorek, 22 grudnia 2026"
+      },
+      "calendar": {
+        "date": "2026-12-22",
+        "season": "advent",
+        "week": 2,
+        "dayOfWeek": "wtorek"
+      },
+      "listSeason": "advent",
+      "getCurrentSeason": "advent",
+      "header": {
+        "date": "2026-12-22",
+        "season": "advent",
+        "week": 2,
+        "dayOfWeek": "wtorek"
+      }
+    },
+    {
+      "note": "?date garbage on Saturday eve (split)",
+      "now": "2026-11-28T16:00:00.000+01:00",
+      "epochMs": 1795878000000,
+      "dateParam": "foo",
+      "selected": {
+        "isoDate": "2026-11-29",
+        "dayOfWeek": "niedziela",
+        "isSundayEve": true,
+        "prettyDate": "niedziela, 29 listopada 2026"
+      },
+      "calendar": {
+        "date": "2026-11-28",
+        "season": "ordinary",
+        "week": 2,
+        "dayOfWeek": "sobota"
+      },
+      "listSeason": "ordinary",
+      "getCurrentSeason": "advent",
+      "header": {
+        "date": "2026-11-28",
+        "season": "ordinary",
+        "week": 2,
+        "dayOfWeek": "sobota"
+      }
+    },
+    {
+      "note": "?date impossible day on Saturday eve",
+      "now": "2026-11-28T16:00:00.000+01:00",
+      "epochMs": 1795878000000,
+      "dateParam": "2026-02-30",
+      "selected": {
+        "isoDate": "2026-11-29",
+        "dayOfWeek": "niedziela",
+        "isSundayEve": true,
+        "prettyDate": "niedziela, 29 listopada 2026"
+      },
+      "calendar": {
+        "date": "2026-11-28",
+        "season": "ordinary",
+        "week": 2,
+        "dayOfWeek": "sobota"
+      },
+      "listSeason": "ordinary",
+      "getCurrentSeason": "advent",
+      "header": {
+        "date": "2026-11-28",
+        "season": "ordinary",
+        "week": 2,
+        "dayOfWeek": "sobota"
+      }
+    },
+    {
+      "note": "?date empty on Saturday eve = absent",
+      "now": "2026-11-28T16:00:00.000+01:00",
+      "epochMs": 1795878000000,
+      "dateParam": "",
+      "selected": {
+        "isoDate": "2026-11-29",
+        "dayOfWeek": "niedziela",
+        "isSundayEve": true,
+        "prettyDate": "niedziela, 29 listopada 2026"
+      },
+      "calendar": {
+        "date": "2026-11-29",
+        "season": "advent",
+        "week": 1,
+        "dayOfWeek": "niedziela"
+      },
+      "listSeason": "advent",
+      "getCurrentSeason": "advent",
+      "header": {
+        "date": "2026-11-28",
+        "season": "ordinary",
+        "week": 2,
+        "dayOfWeek": "sobota"
+      }
+    },
+    {
+      "note": "?date month-only accepted",
+      "now": "2026-12-22T09:00:00.000+01:00",
+      "epochMs": 1797926400000,
+      "dateParam": "2026-03",
+      "selected": {
+        "isoDate": "2026-03-01",
+        "dayOfWeek": "niedziela",
+        "isSundayEve": false,
+        "prettyDate": "niedziela, 1 marca 2026"
+      },
+      "calendar": {
+        "date": "2026-03-01",
+        "season": "lent",
+        "week": 2,
+        "dayOfWeek": "niedziela"
+      },
+      "listSeason": "lent",
+      "getCurrentSeason": "lent",
+      "header": {
+        "date": "2026-03-01",
+        "season": "lent",
+        "week": 2,
+        "dayOfWeek": "niedziela"
+      }
+    },
+    {
+      "note": "?date ISO week accepted",
+      "now": "2026-12-22T09:00:00.000+01:00",
+      "epochMs": 1797926400000,
+      "dateParam": "2026-W10-3",
+      "selected": {
+        "isoDate": "2026-03-04",
+        "dayOfWeek": "środa",
+        "isSundayEve": false,
+        "prettyDate": "środa, 4 marca 2026"
+      },
+      "calendar": {
+        "date": "2026-03-04",
+        "season": "lent",
+        "week": 2,
+        "dayOfWeek": "środa"
+      },
+      "listSeason": "lent",
+      "getCurrentSeason": "lent",
+      "header": {
+        "date": "2026-03-04",
+        "season": "lent",
+        "week": 2,
+        "dayOfWeek": "środa"
+      }
+    },
+    {
+      "note": "?date Zulu converted to local",
+      "now": "2026-12-22T09:00:00.000+01:00",
+      "epochMs": 1797926400000,
+      "dateParam": "2026-02-17T23:30:00Z",
+      "selected": {
+        "isoDate": "2026-02-18",
+        "dayOfWeek": "środa",
+        "isSundayEve": false,
+        "prettyDate": "środa, 18 lutego 2026"
+      },
+      "calendar": {
+        "date": "2026-02-18",
+        "season": "lent",
+        "week": 1,
+        "dayOfWeek": "środa"
+      },
+      "listSeason": "lent",
+      "getCurrentSeason": "lent",
+      "header": {
+        "date": "2026-02-18",
+        "season": "lent",
+        "week": 1,
+        "dayOfWeek": "środa"
+      }
+    },
+    {
+      "note": "?date time-only = today",
+      "now": "2026-12-22T09:00:00.000+01:00",
+      "epochMs": 1797926400000,
+      "dateParam": "16:00",
+      "selected": {
+        "isoDate": "2026-12-22",
+        "dayOfWeek": "wtorek",
+        "isSundayEve": false,
+        "prettyDate": "wtorek, 22 grudnia 2026"
+      },
+      "calendar": {
+        "date": "2026-12-22",
+        "season": "advent",
+        "week": 2,
+        "dayOfWeek": "wtorek"
+      },
+      "listSeason": "advent",
+      "getCurrentSeason": "advent",
+      "header": {
+        "date": "2026-12-22",
+        "season": "advent",
+        "week": 2,
+        "dayOfWeek": "wtorek"
+      }
+    }
+  ]
+}

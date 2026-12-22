@@ -1,15 +1,14 @@
 import { copy } from 'consts/copy';
-import { getCalendarData } from 'utils/date';
-import type { PrayerType } from 'components/layout/PrayerPage';
+import { useTemporalState } from 'time';
+import type { SeasonPrayerListItem } from 'content/types';
 import PrayersInWeek from 'components/layout/PrayersInWeek';
 
 type PropsType = Readonly<{
-  prayers: PrayerType[];
+  prayers: readonly SeasonPrayerListItem[];
 }>;
 
 export default function PrayersList({ prayers }: PropsType) {
-  const calendar = getCalendarData();
-  const currentWeek = calendar?.week || 3;
+  const currentWeek = useTemporalState()?.week;
 
   const firstWeek = prayers.filter(prayer => prayer.week === 1);
   const secondWeek = prayers.filter(prayer => prayer.week === 2);

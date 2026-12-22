@@ -1,12 +1,12 @@
 import { V, R, SaintFrancisPrayer } from './index';
-import { getCalendarData } from 'utils/date';
+import { useTemporalState } from 'time';
 
 type PropsType = Readonly<{
   withAlleluia?: boolean;
 }>;
 
 export const BlessingAndConcludingVersicle = ({ withAlleluia }: PropsType) => {
-  const calendar = getCalendarData();
+  const calendar = useTemporalState()?.calendarDay;
 
   return (
     <div className="section">

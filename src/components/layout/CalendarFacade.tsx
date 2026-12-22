@@ -1,43 +1,38 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { DateTime } from 'luxon';
-import { InfoForDay } from './InfoForDay';
-import { getDataForDay } from 'utils/date';
-import { calendar as ReadingsCalendar } from 'calendar/calendar';
 import Calendar from 'react-calendar';
-import { copy } from 'consts/copy';
+import { InfoForDay } from './InfoForDay';
+import { usePickedDay, useTemporalState } from 'time';
+import type { TemporalState } from 'time';
+import { firstCalendarDate, lastCalendarDate } from 'utils/date';
 import 'react-calendar/dist/Calendar.css';
 
-export function CalendarFacade() {
-  const initialDate = getDataForDay({ date: DateTime.now() });
-  const [dataToDisplay, setDataToDisplay] = useState(initialDate);
+const toLocalDate = (day: string) => DateTime.fromISO(day).toJSDate();
 
-  const firstDate = new Date(
-    DateTime.fromISO(ReadingsCalendar[0].date).toJSDate(),
-  );
-  const lastDate = new Date(
-    DateTime.fromISO(
-      ReadingsCalendar[ReadingsCalendar.length - 1].date,
-    ).toJSDate(),
-  );
-
-  const handleDateChange = (date: Date) => {
-    const dateToCheck = DateTime.fromISO(date.toISOString());
-    setDataToDisplay(getDataForDay({ date: dateToCheck }));
-  };
+function CalendarForPickedDay({ temporal }: { temporal: TemporalState }) {
+  const { day, isPicked, pickDay } = usePickedDay(temporal);
+  const isInCalendar = day >= firstCalendarDate && day <= lastCalendarDate;
+  const isSelected = (isPicked || temporal.explicitDate) && isInCalendar;
 
   return (
     <div className="space-y-4">
       <Calendar
-        onChange={handleDateChange}
-        minDate={firstDate}
-        maxDate={lastDate}
+        key={temporal.plainDate}
+        value={isSelected ? toLocalDate(day) : null}
+        onChange={(date: Date) =>
+          pickDay(DateTime.fromJSDate(date).toFormat('yyyy-LL-dd'))
+        }
+        minDate={toLocalDate(firstCalendarDate)}
+        maxDate={toLocalDate(lastCalendarDate)}
         className="calendar"
       />
-      {dataToDisplay ? (
-        <InfoForDay data={dataToDisplay} />
-      ) : (
-        <div>{copy.notToday}</div>
-      )}
+      <InfoForDay day={day} />
     </div>
   );
+}
+
+export function CalendarFacade() {
+  const temporal = useTemporalState();
+
+  return temporal && <CalendarForPickedDay temporal={temporal} />;
 }

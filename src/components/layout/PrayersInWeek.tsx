@@ -1,9 +1,9 @@
 import SeasonPrayersGroup from './SeasonPrayersGroup';
 import { groupByKey } from 'utils/array';
-import type { PrayerType } from 'components/layout/PrayerPage';
+import type { SeasonPrayerListItem } from 'content/types';
 
 type PropsType = Readonly<{
-  prayers: PrayerType[];
+  prayers: readonly SeasonPrayerListItem[];
   title: string;
   isCurrentWeek: boolean;
 }>;
@@ -18,9 +18,9 @@ export default function PrayersInWeek({
   return (
     <>
       <h3 className="font-semibold text-lg my-4">{title}</h3>
-      {Object.entries(prayersGrouppedByDay).map((prayersFromDay, index) => (
+      {Object.entries(prayersGrouppedByDay).map(prayersFromDay => (
         <SeasonPrayersGroup
-          key={index}
+          key={prayersFromDay[0]}
           prayers={prayersFromDay}
           isCurrentWeek={isCurrentWeek}
         />

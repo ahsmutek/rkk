@@ -1,47 +1,45 @@
-import { useEffect, useState } from 'react';
 import { DateTime } from 'luxon';
 import { InfoForDay } from './InfoForDay';
 import { ChangeDateButton } from './ChangeDateButton';
-import { getDataForDay } from 'utils/date';
-import copy from 'consts/copy';
+import { usePickedDay, useTemporalState } from 'time';
+import type { TemporalState } from 'time';
+import { firstCalendarDate, lastCalendarDate } from 'utils/date';
 
-export function InfoForDayFacade() {
-  const [daysOffset, setDaysOffset] = useState(0);
-  const [tomorrowDataAvailable, setTomorrowDataAvailable] = useState(true);
-  const dateToCheck = DateTime.now().plus({ days: daysOffset });
-  const tomorrowsData = getDataForDay({
-    date: DateTime.now().plus({ days: daysOffset + 1 }),
-  });
-  const dataToDisplay = getDataForDay({ date: dateToCheck });
+const shiftDay = (day: string, days: number) =>
+  DateTime.fromISO(day, { zone: 'utc' }).plus({ days }).toFormat('yyyy-LL-dd');
 
-  useEffect(() => {
-    if (!tomorrowsData) {
-      setTomorrowDataAvailable(false);
-    } else {
-      setTomorrowDataAvailable(true);
-    }
-  }, [tomorrowsData]);
+function InfoForPickedDay({ temporal }: { temporal: TemporalState }) {
+  const { day, pickDay } = usePickedDay(temporal);
 
-  return dataToDisplay ? (
+  // The starting day stays reachable even when the calendar does not cover it.
+  const hasPrevious = day > firstCalendarDate || day > temporal.plainDate;
+  const hasNext = day < lastCalendarDate || day < temporal.plainDate;
+
+  return (
     <div>
       <InfoForDay
-        data={dataToDisplay}
+        day={day}
         controls={
           <div>
             <ChangeDateButton
               type="prev"
-              onClick={() => setDaysOffset(daysOffset - 1)}
+              disabled={!hasPrevious}
+              onClick={() => pickDay(shiftDay(day, -1))}
             />
             <ChangeDateButton
               type="next"
-              disabled={!tomorrowDataAvailable}
-              onClick={() => setDaysOffset(daysOffset + 1)}
+              disabled={!hasNext}
+              onClick={() => pickDay(shiftDay(day, 1))}
             />
           </div>
         }
       />
     </div>
-  ) : (
-    <div>{copy.notToday}</div>
   );
+}
+
+export function InfoForDayFacade() {
+  const temporal = useTemporalState();
+
+  return temporal && <InfoForPickedDay temporal={temporal} />;
 }

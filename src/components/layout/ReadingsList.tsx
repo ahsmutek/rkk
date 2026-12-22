@@ -1,20 +1,9 @@
-import type { MDXRemoteSerializeResult } from 'next-mdx-remote';
 import StyledLink from 'components/layout/StyledLink';
 import { copy } from 'consts/copy';
-
-export type ReadingDataPropsType = Readonly<{
-  page: number;
-  slug: string;
-  title: string;
-}>;
-
-export type ReadingType = Readonly<{
-  source: MDXRemoteSerializeResult;
-}> &
-  ReadingDataPropsType;
+import type { ReadingListItem } from 'content/types';
 
 type PropsType = Readonly<{
-  readings: ReadingType[];
+  readings: readonly ReadingListItem[];
 }>;
 
 export function ReadingsList({ readings }: PropsType) {
@@ -24,11 +13,11 @@ export function ReadingsList({ readings }: PropsType) {
         {copy.readingsHeadline}
       </h3>
       {readings.map(reading => (
-        <div key={reading.page}>
+        <div key={reading.slug}>
           <StyledLink
             internal
             name={reading.title}
-            href={`czytania/${reading.slug}`}
+            href={`/czytania/${reading.slug}`}
           />
         </div>
       ))}

@@ -1,6 +1,6 @@
 import React from 'react';
 import { ChristianUnityWeek } from './ChristianUnityWeek';
-import { getSelectedDate } from 'utils/date';
+import { useTemporalState } from 'time';
 import useOptionalContent from 'utils/useOptionalContent';
 
 type PropsType = Readonly<{
@@ -8,8 +8,8 @@ type PropsType = Readonly<{
 }>;
 
 export const CustomIntercessions = ({ type }: PropsType) => {
-  const { isoDate } = getSelectedDate();
-  const [, month, day] = isoDate.split('-').map(Number);
+  const temporal = useTemporalState();
+  const [, month, day] = temporal?.effectiveDate.split('-').map(Number) ?? [];
   const isWeekOfPrayerForChristianUnity = month === 1 && day >= 18 && day <= 25;
 
   const { optionalContent } = useOptionalContent();

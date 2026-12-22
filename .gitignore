@@ -47,4 +47,11 @@ yarn-error.log*
 **/public/worker-*.js.map
 **/public/fallback-*.js
 
+# generated content
+/public/content/
+/src/generated/
+/e2e/node_modules/
+/e2e/.out/
+*.tsbuildinfo
+
 .idea/

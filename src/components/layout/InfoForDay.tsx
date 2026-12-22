@@ -1,20 +1,25 @@
 import { ExtendedInfo } from './ExtendedInfo';
-import { CalendarDataType } from 'utils/date';
+import { copy } from 'consts/copy';
+import { getCalendarDay, getPrettyDate } from 'utils/date';
 import { makeStartCase } from 'utils/text';
 
 export function InfoForDay({
-  data,
+  day,
   controls,
 }: {
-  data: CalendarDataType;
+  day: string;
   controls?: React.ReactNode;
 }) {
+  const data = getCalendarDay(day);
+
   return (
     <>
       <div className="font-light text-sm  justify-between items-center">
         <div>
           <div className="flex w-full justify-between">
-            <div className="font-medium">{makeStartCase(data.prettyDate)}</div>
+            <div className="font-medium">
+              {makeStartCase(getPrettyDate(day))}
+            </div>
             {controls}
           </div>
           {data?.holidays?.map(holiday => (
@@ -24,7 +29,7 @@ export function InfoForDay({
           ))}
         </div>
       </div>
-      <ExtendedInfo data={data} />
+      {data ? <ExtendedInfo data={data} /> : <div>{copy.notToday}</div>}
     </>
   );
 }

@@ -22,6 +22,8 @@ export const copy = {
   linksTitle: '[HTML]Modlitwy na dziś: [HTML]',
   notToday:
     'Upsi! Ktoś zapomniał o kalendarzu na ten miesiąc 🙁. Jeżeli to pomoże - poniżej znajdują się teksty na okres w ciągu roku.',
+  loading: 'Wczytywanie…',
+  missingInSeason: 'W tym okresie liturgicznym nie ma tekstu tej modlitwy.',
   silence: 'Chwila ciszy...',
   readingsHeadline: 'Czytania liturgiczne',
   fastDay: 'DZIEŃ WSPÓLNEGO POSTU',
