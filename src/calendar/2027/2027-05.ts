@@ -317,7 +317,7 @@ export const May2027: CalendarType = [
   },
   {
     date: '2027-05-23',
-    week: 1,
+    week: 2,
     season: 'pentecost',
     holidays: ['NAJŚWIĘTSZEJ TRÓJCY'],
     passages: ['Pwt 4, 32-34, 39-40', 'Ps 33', 'Rz 8, 14-17', 'Mt 28, 16-20'],
@@ -353,7 +353,7 @@ export const May2027: CalendarType = [
   },
   {
     date: '2027-05-27',
-    week: 1,
+    week: 2,
     season: 'ordinary',
     holidays: ['NAJŚWIĘTSZEGO CIAŁA I KRWI PAŃSKIEJ'],
     passages: ['Wj 24, 3-8', 'Ps 116', 'Hbr 9, 11-15', 'Mk 14, 12-16, 22-26'],
